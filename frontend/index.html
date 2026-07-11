@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RAG Q&A Agent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h2>📄 Knowledge Base</h2>
+      <form id="upload-form">
+        <input type="file" id="file-input" accept=".txt,.md,.pdf" />
+        <button type="submit">Upload & Ingest</button>
+      </form>
+      <div id="upload-status"></div>
+      <ul id="file-list"></ul>
+    </aside>
+
+    <div class="chat-container">
+      <header>
+        <h1>🔎 RAG Q&A Agent</h1>
+        <span class="status" id="status">connected</span>
+      </header>
+
+      <div class="messages" id="messages"></div>
+
+      <form id="chat-form">
+        <input
+          type="text"
+          id="user-input"
+          placeholder="Ask a question about your documents..."
+          autocomplete="off"
+        />
+        <button type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

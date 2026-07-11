@@ -1,0 +1,12 @@
+.env
+*.env
+!.env.example
+venv/
+__pycache__/
+*.pyc
+backend/chroma_db/
+backend/documents/*
+!backend/documents/.gitkeep
+.DS_Store
+.vscode/
+.idea/
